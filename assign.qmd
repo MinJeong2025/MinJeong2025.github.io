@@ -1,0 +1,15 @@
+---
+title: "Assignment"
+---
+
+## Fall 2026
+
+### EPPS 6302 Methods of Data Collection and Production
+
+- [Assignment 2](EPPS6302/assign02.html)
+- [Assignment 3](EPPS6302/assign03.html)
+- [Assignment 4](EPPS6302/assign04.html)
+- [Assignment 5](EPPS6302/assign05.html)
+- [Assignment 6](EPPS6302/assign06.html)
+- [Assignment 7](EPPS6302/assign07.html)
+- [Assignment 8](EPPS6302/assign08.html)

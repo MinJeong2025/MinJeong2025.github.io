@@ -1,0 +1,36 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - paper/**
+    - EPPS6302/**
+website:
+  title: "Min Jeong"
+  description: "One line about your research"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: teaching.qmd
+        text: Teaching
+      - href: cv.qmd
+        text: CV
+      - href: assign.qmd
+        text: Assignments
+    right:
+      - icon: github
+        href: https://github.com/MinJeong2025
+      - icon: envelope
+        href: mailto:Min.Jeong@utdallas.edu
+
+
+format:
+  html:
+    theme:
+      - litera
+    css: styles.css
+    toc: true
+
+

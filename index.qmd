@@ -1,0 +1,28 @@
+---
+title: "Min Jeong"
+image: photo_MinJeong.jpeg
+about:
+ template: marquee # or: jolla, solana, marquee, column
+ image-shape: round
+ image-width: 14em
+ links:
+    - icon: envelope
+      text: Email
+      href: mailto:Min.Jeong@utdallas.edu
+    - icon: github
+      text: GitHub
+      href: https://github.com/MinJeong2025
+    - icon: mortarboard
+      text: Google Scholar
+      href: https://scholar.google.com/citations?user=3TMQKY8AAAAJ
+---
+
+I am a PhD student in Geospatial Information Science at the University of Texas at Dallas.
+
+### Research Interests
+
+• Spatial statistics
+
+• Machine learning application in spatial analysis
+
+------------------------------------------------------------------------
